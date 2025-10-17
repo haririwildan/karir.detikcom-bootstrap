@@ -1,0 +1,191 @@
+/* Navbar */
+#mainNav {
+    background: transparent;
+    box-shadow: none;
+    transition: all 0.4s ease;
+}
+
+#mainNav.scrolled {
+    background: white !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+#mainNav .nav-text {
+    color: white !important;
+    transition: color 0.4s ease;
+}
+
+#mainNav.scrolled .nav-text {
+    color: black !important;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+#navbarMobileMenu {
+    overflow: hidden;
+}
+
+/* Hero Section Styling */
+.hero {
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* video menyesuaikan layar */
+    z-index: 1;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.45);
+    /* efek gelap di atas video */
+    z-index: 2;
+}
+
+.hero .container {
+    z-index: 3;
+}
+
+/* Watch Full Video */
+.watch-text:hover {
+    color: #ffc107;
+}
+
+/* Section 4 */
+#career select {
+    max-width: 250px;
+}
+
+.job-item {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+}
+
+.job-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid #000;
+}
+
+.job-col {
+    flex: 1;
+    text-align: left;
+    padding: 20px 12px;
+    display: flex;
+    align-items: center;
+}
+
+.job-col:first-child {
+    position: relative;
+}
+
+.job-item:hover .job-col:first-child {
+    background-color: #b7c146;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+.job-item:hover .job-col:first-child::after {
+    content: "";
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    background-image: url("img/right-row.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+/* Responsive text */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    /* Section 2 */
+    #about h1 {
+        font-size: 1.8rem;
+    }
+
+    #about h4 {
+        font-size: 1.2rem;
+    }
+
+    #about p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    #about .d-flex.justify-content-end {
+        justify-content: end !important;
+    }
+
+    /* Section 3 */
+    #values img {
+        height: 250px;
+    }
+
+    #values h1 {
+        font-size: 1.8rem;
+    }
+
+    /* Section 4 */
+    #career select {
+        max-width: 450px;
+    }
+
+    .job-item {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: stretch;
+    }
+
+    /* Kolom pertama full width (baris 1) */
+    .job-item .job-col:first-child {
+        width: 100%;
+        flex: 0 0 auto;
+    }
+
+    .job-item .job-badges {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        flex: 0 0 auto;
+    }
+
+    .job-badges .job-col {
+        flex: 1;
+        width: auto;
+        margin-right: 5px;
+        text-align: center;
+    }
+
+    .job-badges .job-col:last-child {
+        margin-right: 0;
+    }
+
+    .job-item .job-col:nth-child(2),
+    .job-item .job-col:nth-child(3) {
+        width: auto;
+        padding: 20px 12px;
+    }
+}
